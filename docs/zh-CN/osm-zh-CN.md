@@ -1,6 +1,6 @@
 # OpenStreetMap 路网剖析
 
-中文 | [English](./docs/en-US/osm.md)
+中文 | [English](./en-US/osm)
 
 OpenStreetMap （下称 OSM ）[^1]使用折线[^2]这种数据结构储存道路交通网络。
 我们关心其中的若干问题：
