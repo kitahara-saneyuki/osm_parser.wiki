@@ -1,5 +1,7 @@
 # OpenStreetMap 路网剖析
 
+中文 | [English](./docs/en-US/osm.md)
+
 OpenStreetMap （下称 OSM ）[^1]使用折线[^2]这种数据结构储存道路交通网络。
 我们关心其中的若干问题：
 
@@ -28,7 +30,7 @@ OpenStreetMap （下称 OSM ）[^1]使用折线[^2]这种数据结构储存道�
 - 长度（ distance ）
 
 有向含权图中，节点指向自己的环（如道路在居民区里终点的环路），在寻路中意义较小，而且可能会造成寻路算法的未定义行为。
-因此我们略过它们，在寻路中使用有向无环图（Directed Acyclic Graph，DAG）
+因此我们略过它们，在寻路中使用有向无环图（ Directed Acyclic Graph ， DAG ）
 
 ## OSM路网数据的SQL表示： osm2pgsql
 
